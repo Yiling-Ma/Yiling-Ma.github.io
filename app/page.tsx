@@ -162,7 +162,7 @@ const publications = [
     videoPoster: '/publications/videovera-collage.jpg',
     authors: ['Yiling Ma', 'Chuhan Li', 'Xin Eric Wang', 'Ming-Hsuan Yang'],
     venue: '',
-    links: [{ label: 'Project', href: 'https://yiling-ma.github.io/VideoVera-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }, { label: 'Code', href: 'https://github.com/Yiling-Ma/VideoVera' }],
+    links: [{ label: 'Project', href: 'https://yiling-ma.github.io/VideoVera-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }],
   },
   {
     title: 'When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models',
