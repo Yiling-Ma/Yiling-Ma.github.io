@@ -190,7 +190,7 @@ a { color: inherit; text-decoration: none; }
 .paw-icon-pad { fill: rgba(224,82,53,.1); stroke: #4b7da0; stroke-width: 4.2; stroke-linejoin: round; }
 .paw-icon-spark { fill: none; stroke: var(--accent); stroke-width: 3.2; stroke-linecap: round; }
 .fur-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: 860px; }
-.fur-card { display: grid; justify-items: center; gap: 10px; padding: 14px 10px 12px; border: 1px solid rgba(75,125,160,.2); border-radius: 22px; background: rgba(231,238,240,.36); text-align: center; }
+.fur-card { display: grid; justify-items: center; gap: 10px; padding: 14px 10px 12px; text-align: center; }
 .fur-card img { width: clamp(82px, 7.4vw, 112px); aspect-ratio: 1; display: block; border-radius: 50%; border: 3px solid rgba(255,255,255,.88); outline: 1px solid rgba(75,125,160,.32); object-fit: cover; box-shadow: 0 12px 24px rgba(21,25,31,.08); }
 .fur-card h3 { margin: 0; color: var(--ink); font-size: 16px; line-height: 1.2; font-weight: 800; }
 .fur-card p { margin: 2px 0 0; color: var(--muted); font-size: 13px; line-height: 1.2; text-transform: lowercase; }
