@@ -110,7 +110,7 @@ const researchAreas = [
     label: 'The physical world',
     question: 'Can we verify how a model reasons about what happens in a scene?',
     description: 'I develop process supervision for video understanding, using spatial and temporal evidence to check intermediate reasoning steps and improve models through feedback.',
-    projects: [{ name: 'VideoVERA', detail: 'Verifiable process rewards from existing video annotations.', href: '' }],
+    projects: [{ name: 'VideoVera', detail: 'Verifiable process rewards from existing video annotations.', href: 'https://arxiv.org/abs/2611.39100' }],
   },
   {
     title: 'Trustworthy Medical AI',
@@ -155,6 +155,12 @@ const teachingItems = [
 ];
 
 const publications = [
+  {
+    title: 'VideoVera: Verifiable Process Reward for Video Reasoning',
+    authors: ['Yiling Ma', 'Chuhan Li', 'Xin Eric Wang', 'Ming-Hsuan Yang'],
+    venue: '',
+    links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }, { label: 'Code', href: 'https://github.com/Yiling-Ma/VideoVera' }],
+  },
   {
     title: 'When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models',
     authors: ['Qizhen Lan', 'Yiling Ma', 'Ruiqi Chen', 'Mengchen Fan', 'Xi Xiao', 'Lin Zhao', 'Liang He', 'Baocheng Geng', 'Pulin Che', 'Tianyang Wang', 'Xiaoqian Jiang'],
