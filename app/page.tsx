@@ -329,7 +329,7 @@ export default function Home() {
           <div className="selected-publication-list">
             {publications.map((publication, publicationIndex) => (
               <article className="selected-publication" key={`${publication.title}-${publicationIndex}`}>
-                <a className={`publication-preview${'video' in publication ? ' publication-preview-motion' : ''}${publication.image === '/publications/ideaambig.svg' ? ' publication-preview-unframed' : ''}`} href={publication.links[0].href} aria-label={`View ${publication.title}`}>
+                <a className={`publication-preview${'video' in publication ? ' publication-preview-motion' : ''}${['/publications/ideaambig.svg', '/publications/actreview.png'].includes(publication.image) ? ' publication-preview-unframed' : ''}`} href={publication.links[0].href} aria-label={`View ${publication.title}`}>
                   {'video' in publication ? <><video src={publication.video} poster={publication.videoPoster} autoPlay muted loop playsInline preload="metadata" aria-label={`Animated research preview for ${publication.title}`} /><img className="publication-motion-poster" src={publication.videoPoster} alt={`Research preview for ${publication.title}`} /></> : publication.image ? <img src={publication.image} alt={`Research preview for ${publication.title}`} loading="lazy" /> : <span className="publication-preview-label"><span>ICML 2026</span><strong>Single-Cell<br />Genomics</strong></span>}
                 </a>
                 <div className="publication-details">
