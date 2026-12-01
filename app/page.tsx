@@ -279,7 +279,7 @@ export default function Home() {
           <div className="research-map">
             <div className="research-north-star">
               <p className="research-overline">My research question</p>
-              <h3>How can we build AI systems<br className="research-title-break" /> that reason from evidence?</h3>
+              <h3>How can we build AI systems that <em>reason from evidence?</em></h3>
               <p>A correct answer is only a starting point. I aim to build reliable foundation models whose reasoning is grounded in evidence, can be verified, and improves through feedback.</p>
             </div>
             <div className="evidence-chain" aria-label="Three connected capabilities">
