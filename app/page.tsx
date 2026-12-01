@@ -99,25 +99,25 @@ function YaleTeachingMark() {
 
 const researchAreas = [
   {
-    title: '1. Trustworthy LLMs & Reasoning',
-    tags: '',
-    question: 'How can we make model outputs not only stronger, but reliably grounded in the right evidence, scope, and reasoning process?',
-    hint: 'show/hide interest in faithful, evidence-grounded language model reasoning.',
-    description: 'I am interested in developing language models that can reason over complex evidence, recognize uncertainty or ambiguity, and produce outputs that are faithful to the underlying information rather than merely plausible.',
+    title: 'Reliable AI for Scientific Research',
+    label: 'Scientific discovery',
+    question: 'Can AI recognize what is missing and turn scientific feedback into concrete progress?',
+    description: 'I study how models assess evidence, identify underspecified methods, and produce grounded, actionable feedback throughout the scientific process.',
+    projects: [{ name: 'ActReview', detail: 'Rebuttal-guided training for actionable peer review.', href: 'https://arxiv.org/abs/2609.09076' }, { name: 'IdeaAMBIG', detail: 'Detecting implementation-critical gaps in research ideas.', href: 'https://arxiv.org/abs/2609.10539' }],
   },
   {
-    title: '2. Multimodal AI for X',
-    tags: '',
-    question: 'How can AI systems connect language, vision, temporal signals, and structured data to support reasoning in complex real-world domains?',
-    hint: 'show/hide interest in connecting heterogeneous evidence across modalities.',
-    description: 'I am interested in multimodal models that integrate heterogeneous evidence, such as text, images, videos, and longitudinal signals, especially in scientific and medical settings where important information is distributed across different data sources.',
+    title: 'Verifiable Multimodal Reasoning',
+    label: 'The physical world',
+    question: 'Can we verify how a model reasons about what happens in a scene?',
+    description: 'I develop process supervision for video understanding, using spatial and temporal evidence to check intermediate reasoning steps and improve models through feedback.',
+    projects: [{ name: 'VideoVERA', detail: 'Verifiable process rewards from existing video annotations.', href: '' }],
   },
   {
-    title: '3. Self-Improvement',
-    tags: '',
-    question: 'How can AI systems learn to improve their own reasoning, feedback, and decision-making over time?',
-    hint: 'show/hide interest in feedback, memory, and iterative refinement.',
-    description: 'I am interested in models that can benefit from feedback, memory, external knowledge, and iterative refinement, moving from one-shot generation toward systems that can diagnose their own weaknesses and become more reliable through interaction.',
+    title: 'Trustworthy Medical AI',
+    label: 'Clinical decisions',
+    question: 'When should a model seek more evidence, and when is that evidence safe to use?',
+    description: 'I study adaptive retrieval, visual evidence use, and evidence selection for medical models, with the goal of supporting clinical reasoning without transferring unsupported findings.',
+    projects: [{ name: 'AdaRAG-CT', detail: 'Adaptive evidence retrieval for 3D CT report generation.', href: 'https://arxiv.org/abs/2603.15822' }, { name: 'When Evidence Vanishes', detail: 'Teaching medical VLMs to depend on visual evidence.', href: 'https://arxiv.org/abs/2610.23469' }, { name: 'Master’s thesis', detail: 'Selecting retrieved evidence for usefulness and safety.', href: '' }],
   },
 ];
 
@@ -276,23 +276,31 @@ export default function Home() {
 
         <section className="content-section" id="research">
           <div className="section-heading research-heading"><ResearchLensIcon /><h2>Research interests</h2></div>
-          <p className="research-statement">My research focuses on building reliable AI systems that can reason over evidence, integrate information across modalities, and improve through feedback and interaction. I am especially interested in language and multimodal models for scientific and high-stakes decision-making, where models must be not only capable, but also grounded, transparent, and adaptive.</p>
-          <div className="research-list">
+          <div className="research-map">
+            <div className="research-north-star">
+              <p className="research-overline">My research question</p>
+              <h3>How can we build AI systems<br className="research-title-break" /> that reason from evidence?</h3>
+              <p>A correct answer is only a starting point. I aim to build reliable foundation models whose reasoning is grounded in evidence, can be verified, and improves through feedback.</p>
+            </div>
+            <div className="evidence-chain" aria-label="Three connected capabilities">
+              <div><span>Retrieve</span><p>Find relevant<br />multimodal evidence</p></div>
+              <div><span>Assess</span><p>Judge sufficiency<br />and trustworthiness</p></div>
+              <div><span>Reason &amp; refine</span><p>Verify reasoning<br />and learn from feedback</p></div>
+            </div>
+            <p className="research-bridge">Three research areas. One evidence-grounded approach.</p>
+          <div className="research-directions">
             {researchAreas.map((area) => (
-              <details className="research-item" key={area.title}>
+              <details className="research-direction" key={area.title}>
                 <summary>
-                  <span className="research-summary-text">
-                    <span>
-                      <span className="research-title">{area.title}:</span>
-                      {area.tags ? <span className="research-tags">{area.tags}</span> : null}
-                    </span>
-                    <span className="research-toggle">→ {area.hint}</span>
-                  </span>
+                  <span className="direction-label">{area.label}</span>
+                  <h3>{area.title}</h3>
+                  <span className="direction-question">{area.question}</span>
+                  <span className="direction-disclosure"><span className="when-closed">Explore research</span><span className="when-open">Close research</span><span className="disclosure-mark" aria-hidden="true">+</span></span>
                 </summary>
-                <p className="research-question"><strong>Question:</strong> {area.question}</p>
-                <p>{area.description}</p>
+                <div className="direction-content"><p>{area.description}</p><ul>{area.projects.map((project) => <li key={project.name}>{project.href ? <a href={project.href}>{project.name}</a> : <strong>{project.name}</strong>}<span>{project.detail}</span></li>)}</ul></div>
               </details>
             ))}
+          </div>
           </div>
         </section>
 
