@@ -230,8 +230,8 @@ const publications = [
   {
     title: 'Low-light image and video enhancement: A comprehensive survey and beyond',
     image: '/publications/low-light.png',
-    video: '/publications/lowlight-comparison.mp4',
-    videoPoster: '/publications/lowlight-comparison.jpg',
+    video: '/publications/lowlight-comparison.mp4?v=clean',
+    videoPoster: '/publications/lowlight-comparison.jpg?v=clean',
     authors: ['Shen Zheng', 'Yiling Ma', 'Jinqian Pan', 'Changjie Lu', 'Gaurav Gupta'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2212.10772' }],
