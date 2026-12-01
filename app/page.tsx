@@ -221,6 +221,8 @@ const publications = [
   {
     title: 'Bridging Gene Regulatory Networks and Causal Representation Learning in Single-Cell Genomics Data',
     image: '',
+    video: '/publications/genomics-expression.mp4',
+    videoPoster: '/publications/genomics-expression.jpg',
     authors: ['Vincenzo Lagani', 'Giorgi Sokhadze', 'Liliia Nigmetzianova', 'Robert Lehmann', 'Yiling Ma', 'Sumeer Khan', 'Xabier Martínez de Morentin', 'Narsis Kiani', 'Mikel Hernaez', 'Alexander A Lukyanov', 'Jesper Tegnér', 'David Gomez-Cabrero'],
     venue: 'ICML 2026',
     links: [{ label: 'Project Page', href: 'https://icml.cc/virtual/2026/70801' }],
