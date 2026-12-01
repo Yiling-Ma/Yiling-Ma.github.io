@@ -167,8 +167,8 @@ const publications = [
   {
     title: 'When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models',
     image: '/publications/evidence.png',
-    video: '/publications/evidence-removal.mp4',
-    videoPoster: '/publications/evidence-removal.jpg',
+    video: '/publications/evidence-removal.mp4?v=no-title',
+    videoPoster: '/publications/evidence-removal.jpg?v=no-title',
     authors: ['Qizhen Lan', 'Yiling Ma', 'Ruiqi Chen', 'Mengchen Fan', 'Xi Xiao', 'Lin Zhao', 'Liang He', 'Baocheng Geng', 'Pulin Che', 'Tianyang Wang', 'Xiaoqian Jiang'],
     equalContributionAuthors: ['Qizhen Lan', 'Yiling Ma'],
     venue: '',
@@ -191,8 +191,8 @@ const publications = [
   {
     title: 'Beyond the Embedding Bottleneck: Adaptive Retrieval-Augmented 3D CT Report Generation',
     image: '/publications/adarag.png',
-    video: '/publications/adarag-trigger.mp4?v=meadow',
-    videoPoster: '/publications/adarag-trigger.jpg?v=meadow',
+    video: '/publications/adarag-trigger.mp4?v=no-title',
+    videoPoster: '/publications/adarag-trigger.jpg?v=no-title',
     authors: ['Renjie Liang', 'Yiling Ma', 'Yang Xing', 'Zhengkang Fan', 'Jinqian Pan', 'Chengkun Sun', 'Li Li', 'Kuang Gong', 'Jie Xu'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2603.15822' }],
