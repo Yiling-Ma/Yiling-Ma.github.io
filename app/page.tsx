@@ -191,8 +191,8 @@ const publications = [
   {
     title: 'Beyond the Embedding Bottleneck: Adaptive Retrieval-Augmented 3D CT Report Generation',
     image: '/publications/adarag.png',
-    video: '/publications/adarag-trigger.mp4',
-    videoPoster: '/publications/adarag-trigger.jpg',
+    video: '/publications/adarag-trigger.mp4?v=meadow',
+    videoPoster: '/publications/adarag-trigger.jpg?v=meadow',
     authors: ['Renjie Liang', 'Yiling Ma', 'Yang Xing', 'Zhengkang Fan', 'Jinqian Pan', 'Chengkun Sun', 'Li Li', 'Kuang Gong', 'Jie Xu'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2603.15822' }],
