@@ -159,6 +159,7 @@ const publications = [
     title: 'VideoVera: Verifiable Process Reward for Video Reasoning',
     image: '/publications/videovera.png',
     video: '/publications/videovera-collage.mp4',
+    videoPoster: '/publications/videovera-collage.jpg',
     authors: ['Yiling Ma', 'Chuhan Li', 'Xin Eric Wang', 'Ming-Hsuan Yang'],
     venue: '',
     links: [{ label: 'Project', href: 'https://yiling-ma.github.io/VideoVera-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }, { label: 'Code', href: 'https://github.com/Yiling-Ma/VideoVera' }],
@@ -166,6 +167,8 @@ const publications = [
   {
     title: 'When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models',
     image: '/publications/evidence.png',
+    video: '/publications/evidence-removal.mp4',
+    videoPoster: '/publications/evidence-removal.jpg',
     authors: ['Qizhen Lan', 'Yiling Ma', 'Ruiqi Chen', 'Mengchen Fan', 'Xi Xiao', 'Lin Zhao', 'Liang He', 'Baocheng Geng', 'Pulin Che', 'Tianyang Wang', 'Xiaoqian Jiang'],
     equalContributionAuthors: ['Qizhen Lan', 'Yiling Ma'],
     venue: '',
@@ -327,7 +330,7 @@ export default function Home() {
             {publications.map((publication, publicationIndex) => (
               <article className="selected-publication" key={`${publication.title}-${publicationIndex}`}>
                 <a className={`publication-preview${'video' in publication ? ' publication-preview-motion' : ''}`} href={publication.links[0].href} aria-label={`View ${publication.title}`}>
-                  {'video' in publication ? <><video src={publication.video} poster="/publications/videovera-collage.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Nine dataset video clips from VideoVera" /><img className="publication-motion-poster" src="/publications/videovera-collage.jpg" alt="Nine dataset clips from VideoVera" /></> : publication.image ? <img src={publication.image} alt={`Research preview for ${publication.title}`} loading="lazy" /> : <span className="publication-preview-label"><span>ICML 2026</span><strong>Single-Cell<br />Genomics</strong></span>}
+                  {'video' in publication ? <><video src={publication.video} poster={publication.videoPoster} autoPlay muted loop playsInline preload="metadata" aria-label={`Animated research preview for ${publication.title}`} /><img className="publication-motion-poster" src={publication.videoPoster} alt={`Research preview for ${publication.title}`} /></> : publication.image ? <img src={publication.image} alt={`Research preview for ${publication.title}`} loading="lazy" /> : <span className="publication-preview-label"><span>ICML 2026</span><strong>Single-Cell<br />Genomics</strong></span>}
                 </a>
                 <div className="publication-details">
                 <h3><a href={publication.links[0].href}>{publication.title}</a></h3>
