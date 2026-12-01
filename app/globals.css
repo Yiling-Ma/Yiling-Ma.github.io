@@ -159,6 +159,13 @@ a { color: inherit; text-decoration: none; }
 .publication-preview { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; overflow: hidden; padding: 8px; background: #fff; border: 1px solid #dce4e9; border-radius: 6px; transition: border-color .2s; }
 .publication-preview:hover { border-color: #4b7da0; }
 .publication-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.publication-preview-motion { padding: 0; }
+.publication-preview-motion video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.publication-preview-motion .publication-motion-poster { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .publication-preview-motion video { display: none; }
+  .publication-preview-motion .publication-motion-poster { display: block; object-fit: cover; }
+}
 .publication-details { min-width: 0; }
 .publication-preview-label { text-align: center; color: #4b7da0; }
 .publication-preview-label > span { display: block; font-size: 12px; letter-spacing: .07em; margin-bottom: 12px; }
