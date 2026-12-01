@@ -178,7 +178,7 @@ const publications = [
     title: 'IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications',
     image: '/publications/ideaambig.svg',
     authors: ['Yiling Ma', 'Yilun Zhao', 'Sihong Wu', 'Manasi Patwardhan', 'Arman Cohan'],
-    venue: '',
+    venue: 'EACL 2027 Accepted',
     links: [{ label: 'Project', href: 'https://yiling-ma.github.io/IdeaAMBIG-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2609.10539' }],
   },
   {
@@ -199,7 +199,7 @@ const publications = [
   },
   {
     title: 'RbtAct: Rebuttal as Supervision for Actionable Review Feedback Generation',
-    image: '/publications/rbtact.png',
+    image: '/publications/rbtact-overview.png',
     authors: ['Sihong Wu', 'Yiling Ma', 'Yilun Zhao', 'Tiansheng Hu', 'Owen Jiang', 'Manasi Patwardhan', 'Arman Cohan'],
     venue: 'ACL 2026',
     links: [{ label: 'Paper', href: 'https://aclanthology.org/2026.findings-acl.1696/' }],
@@ -331,7 +331,7 @@ export default function Home() {
           <div className="selected-publication-list">
             {publications.map((publication, publicationIndex) => (
               <article className="selected-publication" key={`${publication.title}-${publicationIndex}`}>
-                <a className={`publication-preview${'video' in publication ? ' publication-preview-motion' : ''}${['/publications/ideaambig.svg', '/publications/actreview.png'].includes(publication.image) ? ' publication-preview-unframed' : ''}`} href={publication.links[0].href} aria-label={`View ${publication.title}`}>
+                <a className={`publication-preview${'video' in publication ? ' publication-preview-motion' : ''}${['/publications/ideaambig.svg', '/publications/actreview.png', '/publications/rbtact-overview.png'].includes(publication.image) ? ' publication-preview-unframed' : ''}`} href={publication.links[0].href} aria-label={`View ${publication.title}`}>
                   {'video' in publication ? <><video src={publication.video} poster={publication.videoPoster} autoPlay muted loop playsInline preload="metadata" aria-label={`Animated research preview for ${publication.title}`} /><img className="publication-motion-poster" src={publication.videoPoster} alt={`Research preview for ${publication.title}`} /></> : publication.image ? <img src={publication.image} alt={`Research preview for ${publication.title}`} loading="lazy" /> : <span className="publication-preview-label"><span>ICML 2026</span><strong>Single-Cell<br />Genomics</strong></span>}
                 </a>
                 <div className="publication-details">
