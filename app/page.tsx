@@ -157,12 +157,14 @@ const teachingItems = [
 const publications = [
   {
     title: 'VideoVera: Verifiable Process Reward for Video Reasoning',
+    image: '/publications/videovera.png',
     authors: ['Yiling Ma', 'Chuhan Li', 'Xin Eric Wang', 'Ming-Hsuan Yang'],
     venue: '',
-    links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }, { label: 'Code', href: 'https://github.com/Yiling-Ma/VideoVera' }],
+    links: [{ label: 'Project', href: 'https://yiling-ma.github.io/VideoVera-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39100' }, { label: 'Code', href: 'https://github.com/Yiling-Ma/VideoVera' }],
   },
   {
     title: 'When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models',
+    image: '/publications/evidence.png',
     authors: ['Qizhen Lan', 'Yiling Ma', 'Ruiqi Chen', 'Mengchen Fan', 'Xi Xiao', 'Lin Zhao', 'Liang He', 'Baocheng Geng', 'Pulin Che', 'Tianyang Wang', 'Xiaoqian Jiang'],
     equalContributionAuthors: ['Qizhen Lan', 'Yiling Ma'],
     venue: '',
@@ -170,48 +172,56 @@ const publications = [
   },
   {
     title: 'IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications',
+    image: '/publications/ideaambig.svg',
     authors: ['Yiling Ma', 'Yilun Zhao', 'Sihong Wu', 'Manasi Patwardhan', 'Arman Cohan'],
     venue: '',
-    links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2609.10539' }],
+    links: [{ label: 'Project', href: 'https://yiling-ma.github.io/IdeaAMBIG-website/' }, { label: 'arXiv', href: 'https://arxiv.org/abs/2609.10539' }],
   },
   {
     title: 'ActReview: Rebuttal-Guided Training Data and Rubric Rewards for Actionable Peer Review Generation',
+    image: '/publications/actreview.png',
     authors: ['Yiling Ma', 'Yilun Zhao', 'Sihong Wu', 'Ziyu Chen', 'Manasi Patwardhan', 'Arman Cohan'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2609.09076' }],
   },
   {
     title: 'Beyond the Embedding Bottleneck: Adaptive Retrieval-Augmented 3D CT Report Generation',
+    image: '/publications/adarag.png',
     authors: ['Renjie Liang', 'Yiling Ma', 'Yang Xing', 'Zhengkang Fan', 'Jinqian Pan', 'Chengkun Sun', 'Li Li', 'Kuang Gong', 'Jie Xu'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2603.15822' }],
   },
   {
     title: 'RbtAct: Rebuttal as Supervision for Actionable Review Feedback Generation',
+    image: '/publications/rbtact.png',
     authors: ['Sihong Wu', 'Yiling Ma', 'Yilun Zhao', 'Tiansheng Hu', 'Owen Jiang', 'Manasi Patwardhan', 'Arman Cohan'],
     venue: 'ACL 2026',
     links: [{ label: 'Paper', href: 'https://aclanthology.org/2026.findings-acl.1696/' }],
   },
   {
     title: 'Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future',
+    image: '/publications/peer-review.png',
     authors: ['Sihong Wu', 'Owen Jiang', 'Yilun Zhao', 'Tiansheng Hu', 'Yiling Ma', 'Kaiyan Zhang', 'Manasi Patwardhan', 'Arman Cohan'],
     venue: 'ACL 2026',
     links: [{ label: 'Paper', href: 'https://aclanthology.org/2026.acl-long.1504/' }],
   },
   {
     title: 'A Systematic Review of Deep Learning and Machine Learning Applications in Longitudinal Multimodal Clinical Data',
+    image: '/publications/clinical-review.png',
     authors: ['Jinqian Pan', 'Tienyu Chang', 'Mengxian Lyu', 'Weimin Meng', 'Qingyu Wang', 'Yiling Ma', 'Ziyi Chen', 'Xiaohan Li', 'Chengkun Sun', 'Renjie Liang', 'Jennifer Fishe', 'Jie Xu'],
     venue: 'Journal of Healthcare Informatics Research, 2026',
     links: [{ label: 'Paper', href: 'https://link.springer.com/article/10.1007/s41666-026-00248-6' }],
   },
   {
     title: 'Bridging Gene Regulatory Networks and Causal Representation Learning in Single-Cell Genomics Data',
+    image: '',
     authors: ['Vincenzo Lagani', 'Giorgi Sokhadze', 'Liliia Nigmetzianova', 'Robert Lehmann', 'Yiling Ma', 'Sumeer Khan', 'Xabier Martínez de Morentin', 'Narsis Kiani', 'Mikel Hernaez', 'Alexander A Lukyanov', 'Jesper Tegnér', 'David Gomez-Cabrero'],
     venue: 'ICML 2026',
     links: [{ label: 'Project Page', href: 'https://icml.cc/virtual/2026/70801' }],
   },
   {
     title: 'Low-light image and video enhancement: A comprehensive survey and beyond',
+    image: '/publications/low-light.png',
     authors: ['Shen Zheng', 'Yiling Ma', 'Jinqian Pan', 'Changjie Lu', 'Gaurav Gupta'],
     venue: '',
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2212.10772' }],
@@ -315,7 +325,11 @@ export default function Home() {
           <div className="selected-publication-list">
             {publications.map((publication, publicationIndex) => (
               <article className="selected-publication" key={`${publication.title}-${publicationIndex}`}>
-                <h3>{publication.title}</h3>
+                <a className="publication-preview" href={publication.links[0].href} aria-label={`View ${publication.title}`}>
+                  {publication.image ? <img src={publication.image} alt={`Research preview for ${publication.title}`} loading="lazy" /> : <span className="publication-preview-label"><span>ICML 2026</span><strong>Single-Cell<br />Genomics</strong></span>}
+                </a>
+                <div className="publication-details">
+                <h3><a href={publication.links[0].href}>{publication.title}</a></h3>
                 <p className="publication-authors">
                   {publication.authors.map((author, authorIndex) => (
                     <span key={`${author}-${authorIndex}`}>
@@ -334,6 +348,7 @@ export default function Home() {
                       : <span key={link.label}>{link.label}</span>
                   ))}
                 </p>
+                </div>
               </article>
             ))}
           </div>
