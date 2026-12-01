@@ -397,7 +397,7 @@ export default function Home() {
         </section>
 
         <footer>
-          <span>Last updated: Sep 2026 · © Yiling Ma</span>
+          <span>Last updated: Dec 2026 · © Yiling Ma</span>
         </footer>
       </div>
     </main>
