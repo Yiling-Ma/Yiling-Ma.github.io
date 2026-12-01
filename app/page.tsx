@@ -287,7 +287,7 @@ export default function Home() {
               <div><span>Assess</span><p>Judge sufficiency<br />and trustworthiness</p></div>
               <div><span>Reason &amp; refine</span><p>Verify reasoning<br />and learn from feedback</p></div>
             </div>
-            <p className="research-bridge">Three research areas. One evidence-grounded approach.</p>
+            <p className="research-bridge">Three research areas.</p>
           <div className="research-directions">
             {researchAreas.map((area) => (
               <details className="research-direction" key={area.title}>
